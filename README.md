@@ -1,64 +1,78 @@
 <h1 align="center">
   Hi, I'm Pham Tran Quoc
-  <img src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif" width="50" alt="Coding cat" />
+  <img src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif" width="50" alt="Coding cat"/>
 </h1>
 
 <h3 align="center">
-  Software Engineering Student · Full-stack Web Development
+  Software Engineering Student · Full-stack Development · AI Engineering
 </h3>
 
 <p align="center">
-  Ho Chi Minh City, Vietnam
+  UIT – VNU-HCM | Vingroup Applied AI Talent Program (AITC)
 </p>
-
-<!-- Contact links -->
 
 <p align="center">
   <a href="https://quoc-portfolio-roan.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-6366F1?style=flat-square&logo=vercel&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/qu%E1%BB%91c-ph%E1%BA%A1m-tr%E1%BA%A7n-a35029367">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:phamquoc896@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://quoc-portfolio-roan.vercel.app/2A202604113-Pham-Tran-Quoc.pdf">
-    <img src="https://img.shields.io/badge/Resume-4F46E5?style=flat-square" alt="Resume" />
+    <img src="https://img.shields.io/badge/Resume-0D9488?style=flat-square&logo=readdotcv&logoColor=white"/>
   </a>
 </p>
 
 ### About me
 
-Software Engineering student at **University of Information Technology – VNU-HCM**, with expected graduation in June 2027.
+Software Engineering student at **University of Information Technology – VNU-HCM** and a participant in the **Vingroup Applied AI Talent Program – Cohort 5**.
 
-Interested in building reliable **full-stack web applications**, connecting intuitive user interfaces with backend systems, and exploring **Applied AI**.
+Interested in **Software Engineering, Full-stack Development, AI Engineering and AI Agent Systems**.
 
 ### Tech stack
 
+**Programming Languages**
+
+<img src="https://skillicons.dev/icons?i=js,ts,php,python&perline=10" alt="JavaScript, TypeScript, PHP, Python"/>
+
+**Frontend & Backend**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,laravel,mysql&perline=10" alt="React, Next.js, Tailwind CSS, Laravel, MySQL"/>
+
+**AI Engineering & AI-assisted Development**
+
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,laravel,php,mysql,python,git,github,postman&theme=dark&perline=6" />
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,laravel,php,mysql,python,git,github,postman&theme=light&perline=6" />
-    <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,laravel,php,mysql,python,git,github,postman&theme=dark&perline=6"
-      alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Laravel, PHP, MySQL, Python, Git, GitHub and Postman" />
-  </picture>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Codex-181717?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub_Copilot-8957E5?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
 </p>
 
-**Fundamentals:** Object-oriented Programming · Data Structures & Algorithms · RESTful APIs
+**AI Focus:** AI Agents · LLM Applications · Prompt Engineering · Applied AI
 
-**AI-assisted Development:** Codex · Claude · GitHub Copilot
+**Development Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman&perline=10" alt="Git, GitHub, Postman"/>
+
+**Fundamentals:** OOP · Data Structures & Algorithms · RESTful APIs
 
 ### Projects
 
-**Cineon — Movie Booking Web**
+**[Cineon — Movie Booking Web](https://quoc-portfolio-roan.vercel.app/projects/cineon)**
 
-A full-stack movie booking application built with **React, Laravel and MySQL**, featuring temporary seat reservations, RESTful API integration, booking and payment workflows.
+Full-stack movie booking platform featuring seat reservations, booking and payment workflows.
 
-[View Case Study](https://quoc-portfolio-roan.vercel.app/projects/cineon) · [Frontend](https://github.com/Quoosc/movie-booking-frontend) · [Backend](https://github.com/Quoosc/movie-booking-backend)
+**[GSM-08 — AI Voice Agent](https://g08va.duckdns.org/customer/call)**
+
+AI-powered voice assistant for ride booking, trip lookup and fare estimation.
 
 ---
 
-**Explore more:** [Personal Portfolio](https://quoc-portfolio-roan.vercel.app/)
+<p align="center">
+  <a href="https://quoc-portfolio-roan.vercel.app/">
+    <strong>Explore my portfolio →</strong>
+  </a>
+</p>
