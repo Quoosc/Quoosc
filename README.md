@@ -8,7 +8,7 @@
 </h3>
 
 <p align="center">
-  UIT – VNU-HCM | Vingroup Applied AI Talent Program (AITC)
+  UIT – VNU-HCM | Vingroup Applied AI Talent Program (AITC – Cohort 5)
 </p>
 
 <p align="center">
@@ -26,53 +26,50 @@
   </a>
 </p>
 
+---
+
 ### About me
 
 Software Engineering student at **University of Information Technology – VNU-HCM** and a participant in the **Vingroup Applied AI Talent Program – Cohort 5**.
 
-Interested in **Software Engineering, Full-stack Development, AI Engineering and AI Agent Systems**.
+Interested in **Software Engineering, Full-stack Development, AI Engineering, and AI Agent Systems**.
 
 ### Tech stack
 
-**Programming Languages**
-
-<img src="https://skillicons.dev/icons?i=js,ts,php,python&perline=10" alt="JavaScript, TypeScript, PHP, Python"/>
-
-**Frontend & Backend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,laravel,mysql&perline=10" alt="React, Next.js, Tailwind CSS, Laravel, MySQL"/>
-
-**AI Engineering & AI-assisted Development**
-
 <p>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Codex-181717?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub_Copilot-8957E5?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
+  <img src="https://skillicons.dev/icons?i=python,ts,js,php,react,nextjs,tailwind,fastapi,laravel,postgres,mysql,redis&perline=12" alt="Languages, Frameworks & Databases"/>
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,docker,linux,git,github,postman,vercel&perline=12" alt="AI/ML, DevOps & Tools"/>
+</p>
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Codex-181717?style=flat-square&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub_Copilot-8957E5?style=flat-square&logo=githubcopilot&logoColor=white"/>
 </p>
 
-**AI Focus:** AI Agents · LLM Applications · Prompt Engineering · Applied AI
-
-**Development Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,postman&perline=10" alt="Git, GitHub, Postman"/>
-
-**Fundamentals:** OOP · Data Structures & Algorithms · RESTful APIs
+- **Full-stack & Databases:** React · Next.js · Tailwind CSS · FastAPI · Laravel · PostgreSQL · MySQL · Redis
+- **AI & ML/DL:** PyTorch · TensorFlow · OpenCV · Hugging Face · LangChain · AI Agents · RAG · Prompt Engineering
+- **Core & Infrastructure:** Docker · Linux · Git · GitHub · Postman · OOP · Data Structures & Algorithms · RESTful APIs
 
 ### Projects
 
-**[Cineon — Movie Booking Web](https://quoc-portfolio-roan.vercel.app/projects/cineon)**
-
-Full-stack movie booking platform featuring seat reservations, booking and payment workflows.
-
-**[GSM-08 — AI Voice Agent](https://g08va.duckdns.org/customer/call)**
-
-AI-powered voice assistant for ride booking, trip lookup and fare estimation.
-
----
-
-<p align="center">
-  <a href="https://quoc-portfolio-roan.vercel.app/">
-    <strong>Explore my portfolio →</strong>
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://quoc-portfolio-roan.vercel.app/projects/cineon"><strong>Cineon — Movie Booking Web</strong></a>
+      <br />
+      <sub><code>React</code> · <code>Laravel</code> · <code>MySQL</code></sub>
+      <p>Full-stack movie booking platform featuring real-time seat reservations, showtime management, and payment workflows.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://g08va.duckdns.org/customer/call"><strong>GSM-08 — AI Voice Agent</strong></a>
+      <br />
+      <sub><code>Python</code> · <code>FastAPI</code> · <code>AI Agents</code></sub>
+      <p>Real-time AI-powered voice assistant for ride booking, trip lookup, and automated fare estimation.</p>
+    </td>
+  </tr>
+</table>
