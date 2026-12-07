@@ -1,6 +1,6 @@
 <h1 align="center">
   Hi, I'm Pham Tran Quoc
-  <img src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif" width="50" alt="Coding cat"/>
+  <img src="https://media.giphy.com/media/Tg9jENf7x11tdJnyMQ/giphy.gif" width="50" alt="Coding cat"/>
 </h1>
 
 <h3 align="center">
