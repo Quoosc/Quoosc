@@ -60,7 +60,7 @@ Interested in **Software Engineering, Full-stack Development, AI Engineering, an
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://quoc-portfolio-roan.vercel.app/projects/cineon"><strong>Cineon — Movie Booking Web</strong></a>
+      <a href="https://cineon-cinema.vercel.app/"><strong>Cineon — Movie Booking Web</strong></a>
       <br />
       <sub><code>React</code> · <code>Laravel</code> · <code>MySQL</code></sub>
       <p>Full-stack movie booking platform featuring real-time seat reservations, showtime management, and payment workflows.</p>
