@@ -66,7 +66,7 @@ Interested in **Software Engineering, Full-stack Development, AI Engineering, an
       <p>Full-stack movie booking platform featuring real-time seat reservations, showtime management, and payment workflows.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://g08va.duckdns.org/customer/call"><strong>GSM-08 — AI Voice Agent</strong></a>
+      <a href="https://gsm-va2.duckdns.org/"><strong>GSM-08 — AI Voice Agent</strong></a>
       <br />
       <sub><code>Python</code> · <code>FastAPI</code> · <code>AI Agents</code></sub>
       <p>Real-time AI-powered voice assistant for ride booking, trip lookup, and automated fare estimation.</p>
