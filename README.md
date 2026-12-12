@@ -15,7 +15,7 @@
   <a href="https://quoc-portfolio-roan.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-6366F1?style=flat-square&logo=vercel&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/qu%E1%BB%91c-ph%E1%BA%A1m-tr%E1%BA%A7n-a35029367">
+  <a href="https://www.linkedin.com/in/qu%E1%BB%91c-ph%E1%BA%A1m-tr%E1%BA%A5n-a35029367/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:phamquoc896@gmail.com">
